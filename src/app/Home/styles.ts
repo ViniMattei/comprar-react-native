@@ -7,8 +7,10 @@ export const styles = StyleSheet.create({
     alignItems: "center"
   },
 
-  text: {
-    fontSize: 20,
-    fontWeight: "bold"
+
+  logo: {
+    height: 34,
+    width: 134,
   }
+  
 })
